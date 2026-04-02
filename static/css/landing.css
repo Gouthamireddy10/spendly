@@ -189,6 +189,74 @@
     border-radius: 999px;
 }
 
+/* ------------------------------------------------------------------ */
+/* Video modal                                                          */
+/* ------------------------------------------------------------------ */
+
+.lp-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    align-items: center;
+    justify-content: center;
+}
+
+.lp-modal.is-open {
+    display: flex;
+}
+
+.lp-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.lp-modal-box {
+    position: relative;
+    z-index: 1;
+    background: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    width: min(860px, 92vw);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.4);
+}
+
+.lp-modal-close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.8rem;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    color: #fff;
+    font-size: 1.4rem;
+    line-height: 1;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.lp-modal-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.lp-modal-video {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+}
+
+.lp-modal-video iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
 /* Responsive */
 @media (max-width: 600px) {
     .lp-actions {
