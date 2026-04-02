@@ -1,0 +1,210 @@
+/* ------------------------------------------------------------------ */
+/* Landing page — hero section                                          */
+/* ------------------------------------------------------------------ */
+
+.lp-hero {
+    padding: 4rem 2rem 5rem;
+    background: #ffffff;
+}
+
+.lp-hero-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Badge */
+.lp-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #e8f5f0;
+    color: #1a9e6e;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 2rem;
+}
+
+.lp-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #1a9e6e;
+    flex-shrink: 0;
+}
+
+/* Headline */
+.lp-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.75rem, 6vw, 4.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 1.5rem;
+}
+
+.lp-title-teal {
+    color: #1a9e6e;
+}
+
+/* Subtext */
+.lp-subtitle {
+    font-size: 1rem;
+    color: var(--ink-muted);
+    line-height: 1.75;
+    margin-bottom: 2.25rem;
+}
+
+/* CTA buttons */
+.lp-actions {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.lp-btn {
+    display: inline-block;
+    background: #0f0f0f;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.75rem 1.75rem;
+    border-radius: 10px;
+    transition: background 0.2s;
+    text-decoration: none;
+}
+
+.lp-btn:hover {
+    background: #1a9e6e;
+}
+
+/* Plus connector */
+.lp-plus {
+    font-size: 1.25rem;
+    color: var(--ink-faint);
+    margin-bottom: 1.25rem;
+    line-height: 1;
+}
+
+/* App preview frame */
+.lp-frame {
+    width: 100%;
+    background: #f5f4f1;
+    border-radius: 16px;
+    padding: 1.25rem 1.5rem 1.75rem;
+    text-align: left;
+}
+
+/* Traffic lights */
+.lp-traffic {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 1.25rem;
+}
+
+.lp-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.lp-dot-red    { background: #f47067; }
+.lp-dot-yellow { background: #f5a623; }
+.lp-dot-green  { background: #5cb85c; }
+
+/* Stat cards row */
+.lp-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.lp-stat-card {
+    background: #ffffff;
+    padding: 1rem 1.25rem;
+}
+
+.lp-stat-label {
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    margin-bottom: 0.3rem;
+}
+
+.lp-stat-value {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    color: var(--ink);
+    margin-bottom: 0.25rem;
+    line-height: 1.1;
+}
+
+.lp-stat-sub {
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+}
+
+.lp-red  { color: #e03131; }
+.lp-teal { color: #1a9e6e; }
+
+/* Category bar chart */
+.lp-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.lp-bar-row {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.lp-bar-cat {
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    font-weight: 500;
+}
+
+.lp-bar-track {
+    height: 8px;
+    background: #e2e0db;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.lp-bar {
+    height: 100%;
+    border-radius: 999px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .lp-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .lp-btn {
+        text-align: center;
+    }
+
+    .lp-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .lp-subtitle br {
+        display: none;
+    }
+}
